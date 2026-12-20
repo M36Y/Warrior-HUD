@@ -1,6 +1,6 @@
 # BuJo Warrior
 
-**WoW Forever · ForeverAuras · v1.3.8 beta**
+**WoW Forever · ForeverAuras · v1.3.9 beta**
 
 [Open the latest import](https://raw.githubusercontent.com/M36Y/BuJo-Warrior/main/BuJo-Warrior.txt) · [Changes](CHANGELOG.md) · [Report a bug](https://github.com/M36Y/BuJo-Warrior/issues/new)
 
@@ -15,7 +15,21 @@ BuJo Warrior shows PvE rotation prompts for dual-wield Fury and Arms. It also tr
 
 Bookmark the latest import link. It stays the same when a new version is published. Updates require a fresh import in game. [Versioned copies](versions/) are available for rollback.
 
-## What to test
+## Beta test · Fury at 20% target health or less
+
+| Priority | One target | Two or more enemies in melee range |
+| --- | --- | --- |
+| 1 | Execute if usable | Whirlwind if usable |
+| 2 | Overpower proc | Execute if usable |
+| 3 | Spearing Strike if usable | Overpower proc |
+| 4 | Gray Execute reminder | Spearing Strike if usable |
+| 5 | | Gray Execute reminder |
+
+Check that Bloodthirst stays hidden in this phase and Cleave keeps its separate next-swing prompt. Try with and without Improved Execute. Watch for the gray icon at 50% opacity to light up when Execute becomes usable.
+
+If the game hides target health and you lack rage, the reminder may be missing. Please [report what you see](https://github.com/M36Y/BuJo-Warrior/issues/new) with your rage, target health, talent ranks and nearby enemy count.
+
+## Other checks
 
 - **Fury** · Check Whirlwind, Bloodthirst and Execute on single targets and packs. Switch from a low-health target to a healthy one and check that Execute disappears. The main Rend icon has the lowest priority. The separate small reminder has been removed. Watch for Hamstring above 85 rage when both main abilities are on cooldown.
 - **Arms** · Learning Mortal Strike selects Arms. Check stance prompts, Overpower, Rend, Slam and Execute.
