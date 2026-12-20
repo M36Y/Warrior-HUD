@@ -1,12 +1,14 @@
-# BuJo Warrior
+# Warrior HUD by BuJo
 
 **WoW Forever · ForeverAuras · v1.3.9 beta**
 
-[Open the latest import](https://raw.githubusercontent.com/M36Y/BuJo-Warrior/main/BuJo-Warrior.txt) · [Changes](CHANGELOG.md) · [Report a bug](https://github.com/M36Y/BuJo-Warrior/issues/new)
+[Open the latest import](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/Warrior-HUD.txt) · [Changes](CHANGELOG.md) · [Report a bug](https://github.com/M36Y/Warrior-HUD/issues/new)
 
-BuJo Warrior shows PvE rotation prompts for dual-wield Fury and Arms. It also tracks rage, melee swings, cooldowns and debuffs. Arms needs more live testing. The pack does not include a full Protection rotation.
+Warrior HUD shows PvE rotation prompts for dual-wield Fury and Arms. It also tracks rage, melee swings, cooldowns and debuffs. Arms needs more live testing. The pack does not include a full Protection rotation.
 
 ## Install or update
+
+Upgrading from **BuJo Warrior**? The main group is now **Warrior HUD**. This rename keeps the same aura UIDs and rotation logic. Choose **Update** for your existing group if offered. Avoid running two copies.
 
 1. Back up your existing group if you have customized it.
 2. Open the latest import above. Copy the entire line, including the `!WA:2!` prefix.
@@ -27,7 +29,7 @@ Bookmark the latest import link. It stays the same when a new version is publish
 
 Check that Bloodthirst stays hidden in this phase and Cleave keeps its separate next-swing prompt. Try with and without Improved Execute. Watch for the gray icon at 50% opacity to light up when Execute becomes usable.
 
-If the game hides target health and you lack rage, the reminder may be missing. Please [report what you see](https://github.com/M36Y/BuJo-Warrior/issues/new) with your rage, target health, talent ranks and nearby enemy count.
+If the game hides target health and you lack rage, the reminder may be missing. Please [report what you see](https://github.com/M36Y/Warrior-HUD/issues/new) with your rage, target health, talent ranks and nearby enemy count.
 
 ## Other checks
 
