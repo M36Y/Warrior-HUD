@@ -2,6 +2,8 @@
 
 ## 1.3.9 · Beta
 
+- Renamed BuJo Warrior to Warrior HUD by BuJo. The main group is now Warrior HUD. The rename preserves aura UIDs, layout and rotation behavior. [Use the new import link](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/Warrior-HUD.txt).
+
 - Fury now prioritizes Execute on one target. With two or more nearby enemies, usable Whirlwind comes first. Cleave remains a separate next-swing prompt.
 - Bloodthirst is hidden during Execute phase. If Execute is unavailable, Overpower and usable Spearing Strike precede the gray 50% Execute reminder.
 - Execute glows when the game reports it as usable. When target health is hidden and rage is low, the gray reminder may not appear.
