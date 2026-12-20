@@ -1,6 +1,6 @@
 # BuJo Warrior
 
-**WoW Forever · ForeverAuras · v1.3.6 beta**
+**WoW Forever · ForeverAuras · v1.3.8 beta**
 
 [Open the latest import](https://raw.githubusercontent.com/M36Y/BuJo-Warrior/main/BuJo-Warrior.txt) · [Changes](CHANGELOG.md) · [Report a bug](https://github.com/M36Y/BuJo-Warrior/issues/new)
 
@@ -17,7 +17,7 @@ Bookmark the latest import link. It stays the same when a new version is publish
 
 ## What to test
 
-- **Fury** · Check Whirlwind, Bloodthirst and Execute on single targets and packs. Rend has the lowest priority. Watch for Hamstring above 85 rage when both main abilities are on cooldown.
+- **Fury** · Check Whirlwind, Bloodthirst and Execute on single targets and packs. Switch from a low-health target to a healthy one and check that Execute disappears. The main Rend icon has the lowest priority. The separate small reminder has been removed. Watch for Hamstring above 85 rage when both main abilities are on cooldown.
 - **Arms** · Learning Mortal Strike selects Arms. Check stance prompts, Overpower, Rend, Slam and Execute.
 - **Rage** · Check the Berserker Rage prompt with and without Improved Berserker Rage.
 - **Target changes** · Enemy counts depend on visible nameplates and available range information. The Arms Rend timer resets when you switch targets. Bleed-immune enemies may still trigger a Rend prompt.
