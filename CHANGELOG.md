@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.9 · Beta
+
+- Fury now prioritizes Execute on one target. With two or more nearby enemies, usable Whirlwind comes first. Cleave remains a separate next-swing prompt.
+- Bloodthirst is hidden during Execute phase. If Execute is unavailable, Overpower and usable Spearing Strike precede the gray 50% Execute reminder.
+- Execute glows when the game reports it as usable. When target health is hidden and rage is low, the gray reminder may not appear.
+- Arms and Fury priorities above 20% health are unchanged.
+
 ## 1.3.8 · Beta
 
 Fury now requires the game to report Execute as usable before displaying the icon. When target health is hidden, the rotation checks current usability instead of retaining an earlier Execute state. Arms is unchanged. In-game verification is pending.
