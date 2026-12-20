@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.8 · Beta
+
+Fury now requires the game to report Execute as usable before displaying the icon. When target health is hidden, the rotation checks current usability instead of retaining an earlier Execute state. Arms is unchanged. In-game verification is pending.
+
+## 1.3.7 · Local test build
+
+Removed the small Fury Rend reminder. The main Fury Rend icon keeps its lowest priority. This change is included in 1.3.8.
+
 ## 1.3.6 · Beta
 
 Standardized aura descriptions in English. Rotation priorities are unchanged from 1.3.5. This is the first version archived here.
