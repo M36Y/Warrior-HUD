@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.0
+
+**Arms and Protection (including Fury Prot) are in alpha and have not been tested in game.** Fury remains in beta.
+
+- Added tank priorities for Vanguard in Defensive Stance, with separate priorities for one, two to three, and four or more nearby enemies.
+- Added shield and talent checks, a Sunder Armor stack timer, and separate Last Stand and Shield Wall alerts.
+- Hid Overpower in Defensive Stance for all builds.
+- Tank debuff estimates may be inaccurate when the game hides aura data.
+
 ## 1.3.9 · Beta
 
 - Renamed BuJo Warrior to Warrior HUD by BuJo. The main group is now Warrior HUD. The rename preserves aura UIDs, layout and rotation behavior. [Use the new import link](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/Warrior-HUD.txt).
