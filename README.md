@@ -1,6 +1,6 @@
 # Warrior HUD by BuJo
 
-**WoW Forever · ForeverAuras · v1.4.4**
+**WoW Forever · ForeverAuras · v1.4.5**
 
 > [!WARNING]
 > **Arms and Protection (including Fury Prot) are in alpha and have not been tested in game.** Fury remains in beta. Back up your current group before importing.
@@ -27,7 +27,14 @@ Bookmark the latest import link. It stays the same when a new version is publish
 - **Defensive cooldowns** · Look below the rotation for Last Stand below 35% health and Shield Wall below 20% with a shield. Both must be ready to appear together.
 - **Known limits** · When aura data is hidden, the rotation estimates durations and stacks from your successful casts. Other players’ debuffs and early Shield Block expiration can make these estimates inaccurate. Switching targets resets target estimates.
 
-## Tank rotation in 1.4.4
+## Changes in 1.4.5
+
+- Arms now recommends usable Slam with Improved Slam from 15 rage. It waits when Mortal Strike is due within 1.5 seconds or Sweeping Strikes is due on packs within 5 seconds, when cooldowns are readable.
+- Arms keeps Mortal Strike and Overpower during Execute and skips Rend and Slam. Hamstring requires over 45 rage on one target or over 55 on packs. Heroic Strike requires over 70 and Cleave over 60.
+- Dual-wield Fury can suggest Hamstring at 75 rage or more. Rend stays below 75. Tank priorities are unchanged.
+- Fury is in beta. Arms, Fury Prot and Deep Protection are in alpha. This version has not been tested in game.
+
+## Tank rotation
 
 **First priority on every pack size:** If Sunder is active with 7 seconds or less remaining and usable, refresh it before Shield Block, even during SAVE. A missing or expired Sunder follows the normal order below.
 
@@ -42,22 +49,22 @@ Fury remains in beta. Arms, Fury Prot and Deep Protection are untested alphas. T
 - After urgent Sunder, Shield Block comes first with a shield and no active block buff. Revenge follows on one to three enemies. On four or more, Thunder Clap and Demoralizing Shout move ahead of Revenge.
 - SAVE reserves rage for Bloodthirst or a learned Shield Slam with a shield when ready or due within 1.5 seconds. Shield Block, Revenge and multi-target Thunder Clap are exempt. On four or more enemies only a missing Demo can bypass the reserve, never an early refresh.
 - Build Sunder to five stacks in normal priority. At full stacks outside the refresh window, it is the last filler only above 70 rage. The small icon shows yellow stacks above white seconds and glows red below five seconds.
-- Defensive Heroic Strike and Cleave prompts require more than 50 rage. Fury DPS and Arms are unchanged.
+- Defensive Heroic Strike and Cleave prompts require more than 50 rage.
 
 Use Demo and Thunder Clap only when missing or at 5 seconds or less on the current target, including on packs. If the game hides rage, the HUD skips the high-rage filler and conservatively reserves rage near the next strike. Hidden cooldowns may use a six-second estimate from a successful cast.
 
-## Fury beta and DPS racials in 1.4.1
+## Fury beta and DPS racials in 1.4.5
 
 - Fury now shows only Execute in the main rotation at 20% target health or less, including on packs. The gray reminder stays at half opacity when Execute is unavailable. Heroic Strike and Cleave remain separate.
 - Overpower hides after use, on cooldown and during the final 1.5 seconds of the detected proc.
-- Hamstring can appear above 85 rage when both Whirlwind and Bloodthirst are on cooldown, even if the game hides their remaining time. Readable timers must exceed 1.5 seconds.
+- Hamstring can appear at 75 rage or more when both Whirlwind and Bloodthirst are on cooldown, even if the game hides their remaining time. Readable timers must exceed 1.5 seconds.
 - A separate icon beside Death Wish tracks Eureka!, Elune's Light, Blood Fury or Berserking when learned.
 
 If the game hides target health and you lack rage, the reminder may be missing. Please [report what you see](https://github.com/M36Y/Warrior-HUD/issues/new) with your rage, target health, talent ranks and nearby enemy count.
 
 ## Other checks
 
-- **Fury** · Check Whirlwind, Bloodthirst and Execute on single targets and packs. Switch from a low-health target to a healthy one and check that Execute disappears. The main Rend icon has the lowest priority. The separate small reminder has been removed. Watch for Hamstring above 85 rage when both main abilities are on cooldown.
+- **Fury** · Check Whirlwind, Bloodthirst and Execute on single targets and packs. Switch from a low-health target to a healthy one and check that Execute disappears. The main Rend icon has the lowest priority. The separate small reminder has been removed. Watch for Hamstring at 75 rage or more when both main abilities are on cooldown.
 - **Rage** · Check the Berserker Rage prompt with and without Improved Berserker Rage.
 - **Target changes** · Enemy counts depend on visible nameplates and available range information. The Arms Rend timer resets when you switch targets. Bleed-immune enemies may still trigger a Rend prompt.
 
