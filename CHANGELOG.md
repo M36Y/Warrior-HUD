@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.4
+
+- In Fury Prot and Deep Protection, usable Sunder Armor takes first priority with 7 seconds or less left on an active debuff. It bypasses SAVE on any pack size. The small icon still glows red below 5 seconds.
+- Fury DPS and Arms are unchanged. Fury remains in beta. Arms and tank builds remain in alpha. This import has not been tested in game.
+
+### Included from 1.4.3 (test build)
+
+- Demo and Thunder Clap now require a missing debuff or 5 seconds or less remaining, even on packs.
+- The tank Sunder icon tracks one through five stacks independently of the red glow.
+
 ## 1.4.2
 
 Fury remains in beta. Arms, Fury Prot and Deep Protection are untested alphas. This build has not been tested in game.
