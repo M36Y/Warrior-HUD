@@ -1,6 +1,6 @@
 # Warrior HUD by BuJo
 
-**WoW Forever · ForeverAuras · v1.4.0**
+**WoW Forever · ForeverAuras · v1.4.1**
 
 > [!WARNING]
 > **Arms and Protection (including Fury Prot) are in alpha and have not been tested in game.** Fury remains in beta. Back up your current group before importing.
@@ -27,17 +27,12 @@ Bookmark the latest import link. It stays the same when a new version is publish
 - **Defensive cooldowns** · Look below the rotation for Last Stand below 35% health and Shield Wall below 20% with a shield. Both must be ready to appear together.
 - **Known limits** · When aura data is hidden, the rotation estimates durations and stacks from your successful casts. Other players’ debuffs and early Shield Block expiration can make these estimates inaccurate. Switching targets resets target estimates.
 
-## Beta test · Fury at 20% target health or less
+## Fury beta and DPS racials in 1.4.1
 
-| Priority | One target | Two or more enemies in melee range |
-| --- | --- | --- |
-| 1 | Execute if usable | Whirlwind if usable |
-| 2 | Overpower proc | Execute if usable |
-| 3 | Spearing Strike if usable | Overpower proc |
-| 4 | Gray Execute reminder | Spearing Strike if usable |
-| 5 | | Gray Execute reminder |
-
-Check that Bloodthirst stays hidden in this phase and Cleave keeps its separate next-swing prompt. Try with and without Improved Execute. Watch for the gray icon at 50% opacity to light up when Execute becomes usable.
+- Fury now shows only Execute in the main rotation at 20% target health or less, including on packs. The gray reminder stays at half opacity when Execute is unavailable. Heroic Strike and Cleave remain separate.
+- Overpower hides after use, on cooldown and during the final 1.5 seconds of the detected proc.
+- Hamstring can appear above 85 rage when both Whirlwind and Bloodthirst are on cooldown, even if the game hides their remaining time. Readable timers must exceed 1.5 seconds.
+- A separate icon beside Death Wish tracks Eureka!, Elune's Light, Blood Fury or Berserking when learned.
 
 If the game hides target health and you lack rage, the reminder may be missing. Please [report what you see](https://github.com/M36Y/Warrior-HUD/issues/new) with your rage, target health, talent ranks and nearby enemy count.
 

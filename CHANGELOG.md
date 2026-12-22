@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.1
+
+Fury remains in beta. Arms and Protection (including Fury Prot) are untested alphas. The import has not been tested in game.
+
+- Fury now shows only Execute in the main rotation at 20% target health or less, including on packs. The gray reminder stays at half opacity when Execute is unavailable. Heroic Strike and Cleave remain separate.
+- Overpower hides after use, on cooldown and during the final 1.5 seconds of the detected proc.
+- Hamstring can appear above 85 rage when both Whirlwind and Bloodthirst are on cooldown, even if the game hides their remaining time. Readable timers must exceed 1.5 seconds.
+- A separate icon beside Death Wish tracks Eureka!, Elune's Light, Blood Fury or Berserking when learned.
+
 ## 1.4.0
 
 **Arms and Protection (including Fury Prot) are in alpha and have not been tested in game.** Fury remains in beta.
