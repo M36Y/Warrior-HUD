@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.5
+
+- Arms now recommends usable Slam with Improved Slam from 15 rage. It waits when Mortal Strike is due within 1.5 seconds or Sweeping Strikes is due on packs within 5 seconds, when cooldowns are readable.
+- Arms keeps Mortal Strike and Overpower during Execute and skips Rend and Slam. Hamstring requires over 45 rage on one target or over 55 on packs. Heroic Strike requires over 70 and Cleave over 60.
+- Dual-wield Fury can suggest Hamstring at 75 rage or more. Rend stays below 75. Tank priorities are unchanged.
+- Fury is in beta. Arms, Fury Prot and Deep Protection are in alpha. This version has not been tested in game.
+
 ## 1.4.4
 
 - In Fury Prot and Deep Protection, usable Sunder Armor takes first priority with 7 seconds or less left on an active debuff. It bypasses SAVE on any pack size. The small icon still glows red below 5 seconds.
