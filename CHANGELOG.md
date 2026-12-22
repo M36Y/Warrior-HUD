@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.2
+
+Fury remains in beta. Arms, Fury Prot and Deep Protection are untested alphas. This build has not been tested in game.
+
+- Shield Block comes first with a shield and no active block buff. Revenge follows on one to three enemies. On four or more, Thunder Clap and Demoralizing Shout move ahead of Revenge.
+- SAVE reserves rage for Bloodthirst or a learned Shield Slam with a shield when ready or due within 1.5 seconds. Shield Block, Revenge and multi-target Thunder Clap are exempt. On four or more enemies only a missing Demo can bypass the reserve, never an early refresh.
+- Build Sunder to five stacks or refresh below five seconds. At full stacks outside the refresh window, it is the last filler only above 70 rage. The small icon shows yellow stacks above white seconds and glows red below five seconds.
+- Defensive Heroic Strike and Cleave prompts require more than 50 rage. Fury DPS and Arms are unchanged.
+
 ## 1.4.1
 
 Fury remains in beta. Arms and Protection (including Fury Prot) are untested alphas. The import has not been tested in game.

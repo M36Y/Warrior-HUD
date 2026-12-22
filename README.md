@@ -1,6 +1,6 @@
 # Warrior HUD by BuJo
 
-**WoW Forever · ForeverAuras · v1.4.1**
+**WoW Forever · ForeverAuras · v1.4.2**
 
 > [!WARNING]
 > **Arms and Protection (including Fury Prot) are in alpha and have not been tested in game.** Fury remains in beta. Back up your current group before importing.
@@ -26,6 +26,23 @@ Bookmark the latest import link. It stays the same when a new version is publish
 - **Protection and Fury Prot** · Tank prompts require Vanguard and Defensive Stance. Test against one enemy, two or three enemies, and four or more. Check that Shield Block and Shield Slam disappear without a shield. Shield Slam and Bloodthirst should appear only when learned.
 - **Defensive cooldowns** · Look below the rotation for Last Stand below 35% health and Shield Wall below 20% with a shield. Both must be ready to appear together.
 - **Known limits** · When aura data is hidden, the rotation estimates durations and stacks from your successful casts. Other players’ debuffs and early Shield Block expiration can make these estimates inaccurate. Switching targets resets target estimates.
+
+## Tank rotation in 1.4.2
+
+| Enemies | Priority after Shield Block |
+|---|---|
+| 1 | Revenge → BT or Shield Slam → Sunder → Demo → Thunder Clap |
+| 2–3 | Revenge → Thunder Clap → BT or Shield Slam → Sunder → Demo |
+| 4+ | Thunder Clap → Demo → Revenge → BT or Shield Slam → Sunder |
+
+Fury remains in beta. Arms, Fury Prot and Deep Protection are untested alphas. This build has not been tested in game.
+
+- Shield Block comes first with a shield and no active block buff. Revenge follows on one to three enemies. On four or more, Thunder Clap and Demoralizing Shout move ahead of Revenge.
+- SAVE reserves rage for Bloodthirst or a learned Shield Slam with a shield when ready or due within 1.5 seconds. Shield Block, Revenge and multi-target Thunder Clap are exempt. On four or more enemies only a missing Demo can bypass the reserve, never an early refresh.
+- Build Sunder to five stacks or refresh below five seconds. At full stacks outside the refresh window, it is the last filler only above 70 rage. The small icon shows yellow stacks above white seconds and glows red below five seconds.
+- Defensive Heroic Strike and Cleave prompts require more than 50 rage. Fury DPS and Arms are unchanged.
+
+Refresh Demo and single-target Thunder Clap below three seconds. Use Thunder Clap whenever available on packs. If the game hides rage, the HUD skips the high-rage filler and conservatively reserves rage near the next strike. Hidden cooldowns may use a six-second estimate from a successful cast.
 
 ## Fury beta and DPS racials in 1.4.1
 
