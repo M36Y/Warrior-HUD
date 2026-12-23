@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.3
+
+- Fury can suggest Overpower at any rage on one or two targets. Below 5 rage the icon is gray. At 5 or more it glows. With three or more enemies, Overpower appears only in Battle Stance. Whirlwind and Bloodthirst keep priority. Overpower stays hidden during Execute and in Defensive Stance.
+- At 20% target health or less, Fury prioritizes Execute on one target. On packs, a usable Whirlwind comes first. Cleave remains separate.
+- Watch the enemy count and BATTLE, ZERK, HOLD and SAVE hints. A gray Whirlwind countdown reserves the last 1.5 seconds before it returns when the timer is readable.
+- Cleave requires over 50 rage on two enemies or over 45 on three or more when both primary cooldowns exceed 1.5 seconds. Otherwise it requires over 60. Hamstring and Rend are single-target fillers.
+- Keybind labels were removed after testing. Choose Update and check Remove Obsolete Auras to clear old labels and duplicate Overpower icons. Back up your customizations first.
+- Fury is in beta. Arms, Fury Prot and Deep Protection remain in alpha. This build has not been tested in game.
+
 ## 1.4.5
 
 - Arms now recommends usable Slam with Improved Slam from 15 rage. It waits when Mortal Strike is due within 1.5 seconds or Sweeping Strikes is due on packs within 5 seconds, when cooldowns are readable.
