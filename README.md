@@ -1,6 +1,6 @@
 # Warrior HUD by BuJo
 
-**WoW Forever · ForeverAuras · v1.4.5**
+**WoW Forever · ForeverAuras · v1.5.3**
 
 > [!WARNING]
 > **Arms and Protection (including Fury Prot) are in alpha and have not been tested in game.** Fury remains in beta. Back up your current group before importing.
@@ -16,7 +16,7 @@ Upgrading from **BuJo Warrior**? The main group is now **Warrior HUD**. This ren
 1. Back up your existing group if you have customized it.
 2. Open the latest import above. Copy the entire line, including the `!WA:2!` prefix.
 3. In WoW Forever, open ForeverAuras with `/wa`, select **Import** and paste the string.
-4. Review the import and choose **Update** if you already have the group. Check for duplicate groups before testing.
+4. Review the import and choose **Update** if you already have the group. Check **Remove Obsolete Auras** to remove outdated OP icons and experimental keybind labels. Check for duplicate groups before testing.
 
 Bookmark the latest import link. It stays the same when a new version is published. Updates require a fresh import in game. [Versioned copies](versions/) are available for rollback.
 
@@ -27,7 +27,16 @@ Bookmark the latest import link. It stays the same when a new version is publish
 - **Defensive cooldowns** · Look below the rotation for Last Stand below 35% health and Shield Wall below 20% with a shield. Both must be ready to appear together.
 - **Known limits** · When aura data is hidden, the rotation estimates durations and stacks from your successful casts. Other players’ debuffs and early Shield Block expiration can make these estimates inaccurate. Switching targets resets target estimates.
 
-## Changes in 1.4.5
+## Changes in 1.5.3
+
+- Fury can suggest Overpower at any rage on one or two targets. Below 5 rage the icon is gray. At 5 or more it glows. With three or more enemies, Overpower appears only in Battle Stance. Whirlwind and Bloodthirst keep priority. Overpower stays hidden during Execute and in Defensive Stance.
+- At 20% target health or less, Fury prioritizes Execute on one target. On packs, a usable Whirlwind comes first. Cleave remains separate.
+- Watch the enemy count and BATTLE, ZERK, HOLD and SAVE hints. A gray Whirlwind countdown reserves the last 1.5 seconds before it returns when the timer is readable.
+- Cleave requires over 50 rage on two enemies or over 45 on three or more when both primary cooldowns exceed 1.5 seconds. Otherwise it requires over 60. Hamstring and Rend are single-target fillers.
+- Keybind labels were removed after testing. Choose Update and check Remove Obsolete Auras to clear old labels and duplicate Overpower icons. Back up your customizations first.
+- Fury is in beta. Arms, Fury Prot and Deep Protection remain in alpha. This build has not been tested in game.
+
+## Arms and Fury changes in 1.4.5
 
 - Arms now recommends usable Slam with Improved Slam from 15 rage. It waits when Mortal Strike is due within 1.5 seconds or Sweeping Strikes is due on packs within 5 seconds, when cooldowns are readable.
 - Arms keeps Mortal Strike and Overpower during Execute and skips Rend and Slam. Hamstring requires over 45 rage on one target or over 55 on packs. Heroic Strike requires over 70 and Cleave over 60.
@@ -53,18 +62,18 @@ Fury remains in beta. Arms, Fury Prot and Deep Protection are untested alphas. T
 
 Use Demo and Thunder Clap only when missing or at 5 seconds or less on the current target, including on packs. If the game hides rage, the HUD skips the high-rage filler and conservatively reserves rage near the next strike. Hidden cooldowns may use a six-second estimate from a successful cast.
 
-## Fury beta and DPS racials in 1.4.5
+## Fury beta and DPS racials in 1.5.3
 
-- Fury now shows only Execute in the main rotation at 20% target health or less, including on packs. The gray reminder stays at half opacity when Execute is unavailable. Heroic Strike and Cleave remain separate.
+- At 20% target health or less, Fury shows Execute on a single target. A usable Whirlwind has priority on packs. The gray reminder stays at half opacity when Execute is unavailable. Heroic Strike and Cleave remain separate.
 - Overpower hides after use, on cooldown and during the final 1.5 seconds of the detected proc.
-- Hamstring can appear at 75 rage or more when both Whirlwind and Bloodthirst are on cooldown, even if the game hides their remaining time. Readable timers must exceed 1.5 seconds.
+- On one target, Hamstring can appear at 75 rage or more when both Whirlwind and Bloodthirst are on cooldown, even if the game hides their remaining time. Readable timers must exceed 1.5 seconds.
 - A separate icon beside Death Wish tracks Eureka!, Elune's Light, Blood Fury or Berserking when learned.
 
 If the game hides target health and you lack rage, the reminder may be missing. Please [report what you see](https://github.com/M36Y/Warrior-HUD/issues/new) with your rage, target health, talent ranks and nearby enemy count.
 
 ## Other checks
 
-- **Fury** · Check Whirlwind, Bloodthirst and Execute on single targets and packs. Switch from a low-health target to a healthy one and check that Execute disappears. The main Rend icon has the lowest priority. The separate small reminder has been removed. Watch for Hamstring at 75 rage or more when both main abilities are on cooldown.
+- **Fury** · Check Whirlwind, Bloodthirst and Execute on single targets and packs. Switch from a low-health target to a healthy one and check that Execute disappears. The main Rend icon has the lowest priority. The separate small reminder has been removed. On one target, watch for Hamstring at 75 rage or more when both main abilities are on cooldown.
 - **Rage** · Check the Berserker Rage prompt with and without Improved Berserker Rage.
 - **Target changes** · Enemy counts depend on visible nameplates and available range information. The Arms Rend timer resets when you switch targets. Bleed-immune enemies may still trigger a Rend prompt.
 
