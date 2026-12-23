@@ -1,6 +1,6 @@
 # Warrior HUD by BuJo
 
-**WoW Forever · ForeverAuras · v1.5.3**
+**WoW Forever · ForeverAuras · v1.6.0**
 
 > [!WARNING]
 > **Arms and Protection (including Fury Prot) are in alpha and have not been tested in game.** Fury remains in beta. Back up your current group before importing.
@@ -16,7 +16,7 @@ Upgrading from **BuJo Warrior**? The main group is now **Warrior HUD**. This ren
 1. Back up your existing group if you have customized it.
 2. Open the latest import above. Copy the entire line, including the `!WA:2!` prefix.
 3. In WoW Forever, open ForeverAuras with `/wa`, select **Import** and paste the string.
-4. Review the import and choose **Update** if you already have the group. Check **Remove Obsolete Auras** to remove outdated OP icons and experimental keybind labels. Check for duplicate groups before testing.
+4. Review the import and choose **Update** if you already have the group. Check **Remove Obsolete Auras** to remove old resource arcs, outdated OP icons and experimental keybind labels. Check for duplicate groups before testing.
 
 Bookmark the latest import link. It stays the same when a new version is published. Updates require a fresh import in game. [Versioned copies](versions/) are available for rollback.
 
@@ -27,7 +27,14 @@ Bookmark the latest import link. It stays the same when a new version is publish
 - **Defensive cooldowns** · Look below the rotation for Last Stand below 35% health and Shield Wall below 20% with a shield. Both must be ready to appear together.
 - **Known limits** · When aura data is hidden, the rotation estimates durations and stacks from your successful casts. Other players’ debuffs and early Shield Block expiration can make these estimates inaccurate. Switching targets resets target estimates.
 
-## Changes in 1.5.3
+## Changes in 1.6.0
+
+- The new resource display tracks main-hand and off-hand swings independently. Equipping a shield or a two-handed weapon hides the off-hand arc.
+- The segmented red arc scales to your maximum rage, including 105. The number overlaps the right edge.
+- Fury, Arms and tank rotation priorities are unchanged from 1.5.3.
+- Choose **Update** and **Remove Obsolete Auras** to clear the old resource display. Disable the separate Swing & Rage TEST group if installed. Warrior HUD already includes the new display.
+
+## Rotation notes
 
 - Fury can suggest Overpower at any rage on one or two targets. Below 5 rage the icon is gray. At 5 or more it glows. With three or more enemies, Overpower appears only in Battle Stance. Whirlwind and Bloodthirst keep priority. Overpower stays hidden during Execute and in Defensive Stance.
 - At 20% target health or less, Fury prioritizes Execute on one target. On packs, a usable Whirlwind comes first. Cleave remains separate.
@@ -62,7 +69,7 @@ Fury remains in beta. Arms, Fury Prot and Deep Protection are untested alphas. T
 
 Use Demo and Thunder Clap only when missing or at 5 seconds or less on the current target, including on packs. If the game hides rage, the HUD skips the high-rage filler and conservatively reserves rage near the next strike. Hidden cooldowns may use a six-second estimate from a successful cast.
 
-## Fury beta and DPS racials in 1.5.3
+## Fury beta and DPS racials
 
 - At 20% target health or less, Fury shows Execute on a single target. A usable Whirlwind has priority on packs. The gray reminder stays at half opacity when Execute is unavailable. Heroic Strike and Cleave remain separate.
 - Overpower hides after use, on cooldown and during the final 1.5 seconds of the detected proc.
@@ -80,7 +87,3 @@ If the game hides target health and you lack rage, the reminder may be missing. 
 ## Feedback
 
 Open an issue with your pack version, ForeverAuras version, talents, stance, target name, enemy count and rage. Include what you expected and what appeared. For Lua errors, attach the full error after removing private information.
-
-## Credits
-
-The swing display uses Vivianus-Power’s Vivi-Pow - Swing and Vivi-Pow - Swing Segments.

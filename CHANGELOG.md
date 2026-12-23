@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.0
+
+- The new resource display tracks main-hand and off-hand swings independently. Equipping a shield or a two-handed weapon hides the off-hand arc.
+- The segmented red arc scales to your maximum rage, including 105. The number overlaps the right edge.
+- Fury, Arms and tank rotation priorities are unchanged from 1.5.3.
+- Choose **Update** and **Remove Obsolete Auras** to clear the old resource display. Disable the separate Swing & Rage TEST group if installed. Warrior HUD already includes the new display.
+
 ## 1.5.3
 
 - Fury can suggest Overpower at any rage on one or two targets. Below 5 rage the icon is gray. At 5 or more it glows. With three or more enemies, Overpower appears only in Battle Stance. Whirlwind and Bloodthirst keep priority. Overpower stays hidden during Execute and in Defensive Stance.
