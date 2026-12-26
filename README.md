@@ -1,6 +1,6 @@
 # Warrior HUD by BuJo
 
-**WoW Forever · ForeverAuras · v1.6.0**
+**WoW Forever · ForeverAuras · v1.7.0**
 
 > [!WARNING]
 > **Arms and Protection (including Fury Prot) are in alpha and have not been tested in game.** Fury remains in beta. Back up your current group before importing.
@@ -27,28 +27,13 @@ Bookmark the latest import link. It stays the same when a new version is publish
 - **Defensive cooldowns** · Look below the rotation for Last Stand below 35% health and Shield Wall below 20% with a shield. Both must be ready to appear together.
 - **Known limits** · When aura data is hidden, the rotation estimates durations and stacks from your successful casts. Other players’ debuffs and early Shield Block expiration can make these estimates inaccurate. Switching targets resets target estimates.
 
-## Changes in 1.6.0
+## Changes in 1.7.0
 
-- The new resource display tracks main-hand and off-hand swings independently. Equipping a shield or a two-handed weapon hides the off-hand arc.
-- The segmented red arc scales to your maximum rage, including 105. The number overlaps the right edge.
-- Fury, Arms and tank rotation priorities are unchanged from 1.5.3.
-- Choose **Update** and **Remove Obsolete Auras** to clear the old resource display. Disable the separate Swing & Rage TEST group if installed. Warrior HUD already includes the new display.
-
-## Rotation notes
-
-- Fury can suggest Overpower at any rage on one or two targets. Below 5 rage the icon is gray. At 5 or more it glows. With three or more enemies, Overpower appears only in Battle Stance. Whirlwind and Bloodthirst keep priority. Overpower stays hidden during Execute and in Defensive Stance.
-- At 20% target health or less, Fury prioritizes Execute on one target. On packs, a usable Whirlwind comes first. Cleave remains separate.
-- Watch the enemy count and BATTLE, ZERK, HOLD and SAVE hints. A gray Whirlwind countdown reserves the last 1.5 seconds before it returns when the timer is readable.
-- Cleave requires over 50 rage on two enemies or over 45 on three or more when both primary cooldowns exceed 1.5 seconds. Otherwise it requires over 60. Hamstring and Rend are single-target fillers.
-- Keybind labels were removed after testing. Choose Update and check Remove Obsolete Auras to clear old labels and duplicate Overpower icons. Back up your customizations first.
-- Fury is in beta. Arms, Fury Prot and Deep Protection remain in alpha. This build has not been tested in game.
-
-## Arms and Fury changes in 1.4.5
-
-- Arms now recommends usable Slam with Improved Slam from 15 rage. It waits when Mortal Strike is due within 1.5 seconds or Sweeping Strikes is due on packs within 5 seconds, when cooldowns are readable.
-- Arms keeps Mortal Strike and Overpower during Execute and skips Rend and Slam. Hamstring requires over 45 rage on one target or over 55 on packs. Heroic Strike requires over 70 and Cleave over 60.
-- Dual-wield Fury can suggest Hamstring at 75 rage or more. Rend stays below 75. Tank priorities are unchanged.
-- Fury is in beta. Arms, Fury Prot and Deep Protection are in alpha. This version has not been tested in game.
+- Select **Warrior HUD > 01 Fury Rotation > WW > Custom Options**. Toggle Rend (off by default), Overpower, Spearing Strike, Hamstring, stance dancing and Sunder reminders.
+- Overpower requires under 40 rage on one target or under 30 on packs. Leave 1.5 seconds for WW and BT and more than 1.5 seconds on the proc. Battle swaps are for Overpower only. Spearing Strike and optional Rend require Battle. No dance during Execute.
+- Heroic Strike above 65, Cleave above 60, single-target Hamstring above 85. The swing prompt glows from 90. Sunder refresh defaults to 5 seconds.
+- Dynamic swing spending and Death Wish timing are opt-in. Dynamic spending reserves 30 rage when both cooldowns exceed 1.5 seconds outside Execute. Death Wish estimates remaining time from target HP loss after five seconds, suggesting use at 210+ or 30 or fewer seconds left, during Execute or on packs. Target changes and immunity can affect the estimate.
+- Hidden rage uses default swing and Hamstring thresholds. Missing cooldown data can suppress stance prompts. Test in game before raiding. Fury is beta and other builds remain alpha.
 
 ## Tank rotation
 
@@ -73,14 +58,13 @@ Use Demo and Thunder Clap only when missing or at 5 seconds or less on the curre
 
 - At 20% target health or less, Fury shows Execute on a single target. A usable Whirlwind has priority on packs. The gray reminder stays at half opacity when Execute is unavailable. Heroic Strike and Cleave remain separate.
 - Overpower hides after use, on cooldown and during the final 1.5 seconds of the detected proc.
-- On one target, Hamstring can appear at 75 rage or more when both Whirlwind and Bloodthirst are on cooldown, even if the game hides their remaining time. Readable timers must exceed 1.5 seconds.
 - A separate icon beside Death Wish tracks Eureka!, Elune's Light, Blood Fury or Berserking when learned.
 
 If the game hides target health and you lack rage, the reminder may be missing. Please [report what you see](https://github.com/M36Y/Warrior-HUD/issues/new) with your rage, target health, talent ranks and nearby enemy count.
 
 ## Other checks
 
-- **Fury** · Check Whirlwind, Bloodthirst and Execute on single targets and packs. Switch from a low-health target to a healthy one and check that Execute disappears. The main Rend icon has the lowest priority. The separate small reminder has been removed. On one target, watch for Hamstring at 75 rage or more when both main abilities are on cooldown.
+- **Fury** · Check Whirlwind, Bloodthirst and Execute on single targets and packs. Switch from a low-health target to a healthy one and check that Execute disappears. Check optional Rend in Battle and Hamstring above 85 rage.
 - **Rage** · Check the Berserker Rage prompt with and without Improved Berserker Rage.
 - **Target changes** · Enemy counts depend on visible nameplates and available range information. The Arms Rend timer resets when you switch targets. Bleed-immune enemies may still trigger a Rend prompt.
 

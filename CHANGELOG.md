@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.7.0
+
+- Select **Warrior HUD > 01 Fury Rotation > WW > Custom Options**. Toggle Rend (off by default), Overpower, Spearing Strike, Hamstring, stance dancing and Sunder reminders.
+- Overpower requires under 40 rage on one target or under 30 on packs. Leave 1.5 seconds for WW and BT and more than 1.5 seconds on the proc. Battle swaps are for Overpower only. Spearing Strike and optional Rend require Battle. No dance during Execute.
+- Heroic Strike above 65, Cleave above 60, single-target Hamstring above 85. The swing prompt glows from 90. Sunder refresh defaults to 5 seconds.
+- Dynamic swing spending and Death Wish timing are opt-in. Dynamic spending reserves 30 rage when both cooldowns exceed 1.5 seconds outside Execute. Death Wish estimates remaining time from target HP loss after five seconds, suggesting use at 210+ or 30 or fewer seconds left, during Execute or on packs. Target changes and immunity can affect the estimate.
+- Hidden rage uses default swing and Hamstring thresholds. Missing cooldown data can suppress stance prompts. Test in game before raiding. Fury is beta and other builds remain alpha.
+
 ## 1.6.0
 
 - The new resource display tracks main-hand and off-hand swings independently. Equipping a shield or a two-handed weapon hides the off-hand arc.
