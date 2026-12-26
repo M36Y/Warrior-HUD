@@ -2,6 +2,12 @@
 
 [Latest import](Warrior-HUD.txt) · [Version archive](versions/README.md) · [Fury settings](docs/fury.md)
 
+## 1.7.1
+
+- Configure each Fury spell separately. WW and BT have independent cooldown windows. Execute has a visibility switch. Rend remains off by default.
+- Heroic Strike and Cleave now have separate dynamic spending and rage warnings. If Lua cannot read rage, native checks use fixed thresholds above 65 and 60 respectively. Queued attacks remain visible.
+- Separated Rend tracking from WW text to preserve target counts and stance hints. Keep Fury Priority enabled.
+
 ## 1.7.0
 
 - Select **Warrior HUD > 01 Fury Rotation > WW > Custom Options**. Toggle Rend (off by default), Overpower, Spearing Strike, Hamstring, stance dancing and Sunder reminders.
