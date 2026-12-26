@@ -6,6 +6,7 @@ Use a versioned link to return to a specific build. Back up your group first and
 
 | Version | Group name | Import string |
 | --- | --- | --- |
+| 1.7.1 | Warrior HUD | [Warrior-HUD-v1.7.1.txt](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/versions/Warrior-HUD-v1.7.1.txt) |
 | 1.7.0 | Warrior HUD | [Warrior-HUD-v1.7.0.txt](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/versions/Warrior-HUD-v1.7.0.txt) |
 | 1.6.0 | Warrior HUD | [Warrior-HUD-v1.6.0.txt](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/versions/Warrior-HUD-v1.6.0.txt) |
 | 1.5.3 | Warrior HUD | [Warrior-HUD-v1.5.3.txt](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/versions/Warrior-HUD-v1.5.3.txt) |
