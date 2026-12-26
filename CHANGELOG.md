@@ -2,6 +2,19 @@
 
 [Latest import](Warrior-HUD.txt) · [Version archive](versions/README.md) · [Fury settings](docs/fury.md)
 
+## 1.7.3
+
+- The group and every child load only on Warriors in WoW Forever.
+- Victory Rush appears beside Battle Shout, above the racial icon, when usable with a valid target and ready. It does not change rotation priority.
+- **BuJo - No Auto Attack** shows **NO AUTO ATTACK** in combat when the main-hand swing timer is stopped. Disable it in its own Custom Options. Enabled by default for all Warrior builds.
+- Hamstring retains the tested 1.7.2 behavior above 85 rage by default, independent of WW and BT.
+
+Import and simulated trigger checks passed. In-game verification of 1.7.3 is pending.
+
+## 1.7.2 (test)
+
+- Separated the Hamstring indicator from WW and BT.
+
 ## 1.7.1
 
 - Configure each Fury spell separately. WW and BT have independent cooldown windows. Execute has a visibility switch. Rend remains off by default.

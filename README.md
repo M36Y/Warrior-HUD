@@ -1,6 +1,6 @@
 # Warrior HUD by BuJo
 
-**WoW Forever · ForeverAuras · v1.7.1**
+**WoW Forever · ForeverAuras · v1.7.3**
 
 [Copy from Wago](https://wago.io/pOooYNi-x) · [Open the import string](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/Warrior-HUD.txt) · [Changelog](CHANGELOG.md) · [Previous versions](versions/README.md)
 
@@ -12,7 +12,14 @@ Warrior HUD suggests your next attack and tracks rage, both weapon swings, coold
 | Arms | Alpha | [Arms testing](docs/arms-and-tanking.md#arms) |
 | Protection and Fury Prot | Alpha | [Tank priorities](docs/arms-and-tanking.md#tank-priorities) |
 
-Fury 1.7.1 was tested in game. Back up your current group before updating.
+- The group and every child load only on Warriors in WoW Forever.
+- Victory Rush appears beside Battle Shout, above the racial icon, when usable with a valid target and ready. It does not change rotation priority.
+- **BuJo - No Auto Attack** shows **NO AUTO ATTACK** in combat when the main-hand swing timer is stopped. Disable it in its own Custom Options. Enabled by default for all Warrior builds.
+- Hamstring retains the tested 1.7.2 behavior above 85 rage by default, independent of WW and BT.
+
+Import and simulated trigger checks passed. In-game verification of 1.7.3 is pending.
+
+ Back up your current group before updating.
 
 ## Install or update
 

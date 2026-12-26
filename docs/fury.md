@@ -6,7 +6,16 @@ Open **Custom Options** on the individual spell. Use **Fury Return to Berserker*
 
 Set WW and BT windows separately. Toggle the Execute icon on Execute. Adjust the Sunder reminder on Sunder Armor. Configure each swing threshold, dynamic option and rage warning on Heroic Strike or Cleave under 03 Next Swing.
 
-## Defaults in 1.7.1
+## New in 1.7.3
+
+- The group and every child load only on Warriors in WoW Forever.
+- Victory Rush appears beside Battle Shout, above the racial icon, when usable with a valid target and ready. It does not change rotation priority.
+- **BuJo - No Auto Attack** shows **NO AUTO ATTACK** in combat when the main-hand swing timer is stopped. Disable it in its own Custom Options. Enabled by default for all Warrior builds.
+- Hamstring retains the tested 1.7.2 behavior above 85 rage by default, independent of WW and BT.
+
+Import and simulated trigger checks passed. In-game verification of 1.7.3 is pending.
+
+## Defaults in 1.7.3
 
 | Prompt | Default | Boundary to test |
 | --- | --- | --- |
@@ -14,7 +23,7 @@ Set WW and BT windows separately. Toggle the Execute icon on Execute. Adjust the
 | Overpower on two or more targets | Below 30 rage | 29 qualifies, 30 does not |
 | Heroic Strike | Above 65 rage | Starts at 66 |
 | Cleave | Above 60 rage | Starts at 61 |
-| Hamstring | Above 85 rage on one target | Starts at 86 in a free filler window |
+| Hamstring | Above 85 rage | Starts at 86 regardless of target count, WW or BT |
 | Rage warning | At least 90 rage | Next-swing prompt glows at 90 |
 | WW and BT cooldowns | At least 1.5 seconds left on each | Both must have time for a stance swap |
 | Overpower proc | More than 1.5 seconds left | Hidden during the last 1.5 seconds |
