@@ -1,5 +1,7 @@
 # Changelog
 
+[Latest import](Warrior-HUD.txt) · [Version archive](versions/README.md) · [Fury settings](docs/fury.md)
+
 ## 1.7.0
 
 - Select **Warrior HUD > 01 Fury Rotation > WW > Custom Options**. Toggle Rend (off by default), Overpower, Spearing Strike, Hamstring, stance dancing and Sunder reminders.
