@@ -2,9 +2,11 @@
 
 [Installation](../README.md) · [Version history](../CHANGELOG.md)
 
-Open **Warrior HUD → 01 Fury Rotation → WW → Custom Options**. Keep WW enabled. You can toggle Rend, Overpower, Spearing Strike, Hamstring, stance dancing and Sunder reminders separately.
+Open **Custom Options** on the individual spell. Use **Fury Return to Berserker** for stance dancing and retained rage. Keep **Fury Priority** enabled. Review your settings after upgrading from 1.7.0.
 
-## Defaults in 1.7.0
+Set WW and BT windows separately. Toggle the Execute icon on Execute. Adjust the Sunder reminder on Sunder Armor. Configure each swing threshold, dynamic option and rage warning on Heroic Strike or Cleave under 03 Next Swing.
+
+## Defaults in 1.7.1
 
 | Prompt | Default | Boundary to test |
 | --- | --- | --- |
@@ -27,7 +29,7 @@ Open **Warrior HUD → 01 Fury Rotation → WW → Custom Options**. Keep WW ena
 
 ## Experimental options
 
-Both options start disabled.
+All experimental options start disabled.
 
 - **Dynamic HS / Cleave** can lower the spending threshold outside Execute when both primary cooldowns exceed 1.5 seconds. It reserves 30 rage after the estimated cost.
 - **Death Wish timing** estimates remaining fight time from target health loss after five seconds. It suggests use with at least 210 seconds or at most 30 seconds remaining, during Execute or on packs. Target changes, healing and immunity affect this estimate.
@@ -36,4 +38,4 @@ Both options start disabled.
 
 Try one target and then two. Check the boundaries above, switch from a low-health target to a healthy one and confirm that Execute clears. Test Berserker Rage with and without Improved Berserker Rage.
 
-Enemy counts depend on visible nameplates and range information. Hidden rage uses default next-swing and Hamstring thresholds. Hidden cooldowns can suppress stance prompts. If target health is hidden and rage is low, the gray Execute reminder may be missing.
+Enemy counts depend on visible nameplates and range information. When rage is protected, native checks use fixed thresholds above 65 for HS and 60 for Cleave. Queued attacks still show. Hidden cooldowns can suppress stance prompts. If target health is hidden and rage is low, the gray Execute reminder may be missing.
