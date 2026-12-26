@@ -1,6 +1,6 @@
 # Warrior HUD by BuJo
 
-**WoW Forever · ForeverAuras · v1.7.0**
+**WoW Forever · ForeverAuras · v1.7.1**
 
 [Copy from Wago](https://wago.io/pOooYNi-x) · [Open the import string](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/Warrior-HUD.txt) · [Changelog](CHANGELOG.md) · [Previous versions](versions/README.md)
 
@@ -12,7 +12,7 @@ Warrior HUD suggests your next attack and tracks rage, both weapon swings, coold
 | Arms | Alpha | [Arms testing](docs/arms-and-tanking.md#arms) |
 | Protection and Fury Prot | Alpha | [Tank priorities](docs/arms-and-tanking.md#tank-priorities) |
 
-Version 1.7.0 still needs in-game testing. Back up your current group before updating.
+Fury 1.7.1 was tested in game. Back up your current group before updating.
 
 ## Install or update
 
@@ -25,6 +25,6 @@ Upgrading from **BuJo Warrior**? The group name changed and the original aura ID
 
 ## Configure Fury
 
-Open **Warrior HUD → 01 Fury Rotation → WW → Custom Options**. Keep WW enabled because it controls Fury recommendations. Rend and both experimental options start disabled.
+Open **Custom Options** on the individual spell. Use **Fury Return to Berserker** for stance dancing and retained rage. Keep **Fury Priority** enabled. Review your settings after upgrading from 1.7.0. Rend and experimental options start disabled.
 
 [View thresholds and test cases](docs/fury.md) · [Report a bug](https://github.com/M36Y/Warrior-HUD/issues/new)
