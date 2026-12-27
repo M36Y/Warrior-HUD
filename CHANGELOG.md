@@ -2,6 +2,15 @@
 
 [Latest import](Warrior-HUD.txt) · [Version archive](versions/README.md) · [Fury settings](docs/fury.md)
 
+## 1.7.7
+
+- Fury Overpower uses the 1.6.0 proc detection and cooldown checks. **Enable OP rage limits** is off by default. Turn it on under **Warrior HUD - Overpower → Custom Options** for separate single-target and AoE limits (below 40 and 30 by default).
+- Fury Spearing Strike follows Overpower in Battle Stance only. Set **Spearing Strike: rage <** in its Custom Options. At 75 rage or higher by default, the rotation skips the spell instead of selecting an invisible icon.
+- Both prompts require WW and BT to be on cooldown. When a timer is readable, it must exceed the configured window. Hidden timer values alone no longer block a prompt. Hidden rage bypasses the upper limits.
+- Moved NO AUTO ATTACK to X 210, Y 90.
+
+Overpower appeared in game on 1.7.6 with limits off and with the single-target limit set to 40. Version 1.7.7 passed simulation checks. Spearing Strike still needs in-game testing.
+
 ## 1.7.3
 
 - The group and every child load only on Warriors in WoW Forever.

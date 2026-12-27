@@ -1,6 +1,6 @@
 # Warrior HUD by BuJo
 
-**WoW Forever · ForeverAuras · v1.7.3**
+**WoW Forever · ForeverAuras · v1.7.7**
 
 [Copy from Wago](https://wago.io/pOooYNi-x) · [Open the import string](https://raw.githubusercontent.com/M36Y/Warrior-HUD/main/Warrior-HUD.txt) · [Changelog](CHANGELOG.md) · [Previous versions](versions/README.md)
 
@@ -17,9 +17,16 @@ Warrior HUD suggests your next attack and tracks rage, both weapon swings, coold
 - **BuJo - No Auto Attack** shows **NO AUTO ATTACK** in combat when the main-hand swing timer is stopped. Disable it in its own Custom Options. Enabled by default for all Warrior builds.
 - Hamstring retains the tested 1.7.2 behavior above 85 rage by default, independent of WW and BT.
 
-Import and simulated trigger checks passed. In-game verification of 1.7.3 is pending.
+## What's new in 1.7.7
 
- Back up your current group before updating.
+- Fury Overpower uses the 1.6.0 proc detection and cooldown checks. **Enable OP rage limits** is off by default. Turn it on under **Warrior HUD - Overpower → Custom Options** for separate single-target and AoE limits (below 40 and 30 by default).
+- Fury Spearing Strike follows Overpower in Battle Stance only. Set **Spearing Strike: rage <** in its Custom Options. At 75 rage or higher by default, the rotation skips the spell instead of selecting an invisible icon.
+- Both prompts require WW and BT to be on cooldown. When a timer is readable, it must exceed the configured window. Hidden timer values alone no longer block a prompt. Hidden rage bypasses the upper limits.
+- Moved NO AUTO ATTACK to X 210, Y 90.
+
+Overpower appeared in game on 1.7.6 with limits off and with the single-target limit set to 40. Version 1.7.7 passed simulation checks. Spearing Strike still needs in-game testing.
+
+Back up your current group before updating.
 
 ## Install or update
 
